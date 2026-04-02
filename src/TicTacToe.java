@@ -9,3 +9,4 @@ public class TicTacToe {
     }
 
 }
+// INSTRUCTIONS: Run 'javac src/TicTacToe.java' then 'java -cp src TicTacToe' to start the game
